@@ -4,11 +4,11 @@ Integration Home Assistant locale pour piloter des radiateurs électriques fran�
 
 ## Pages
 
-- [Configuration](Configuration.md)
-- [Fonctionnement](Fonctionnement.md)
-- [Carte Lovelace](Carte.md)
-- [Notifications](Notifications.md)
-- [Dépannage](Depannage.md)
+- [Configuration](Configuration)
+- [Fonctionnement](Fonctionnement)
+- [Carte Lovelace](Carte)
+- [Notifications](Notifications)
+- [Dépannage](Depannage)
 
 Version documentée : **3.1.26** (manifest, `VERSION` et tag de release alignés ; HACS installe le zip `electric_heater.zip` de la release).
 

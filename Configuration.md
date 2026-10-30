@@ -27,7 +27,7 @@ Paramètres → Appareils et services → Ajouter → **Chauffage Electrique Fil
 | Hystérésis Confort | 0,3 °C par défaut |
 | Délai fenêtre ouverte | 45 s par défaut |
 | Renvoi périodique fil pilote | 10 min par défaut (pris en compte après redémarrage) |
-| Notifications | Activées par défaut (voir [Notifications](Notifications.md)) |
+| Notifications | Activées par défaut (voir [Notifications](Notifications)) |
 | Service notify en plus | Liste des `notify.*` (application mobile en premier) |
 
 Entité : `climate.electric_heater_central`.
@@ -47,4 +47,4 @@ Ajouter **à nouveau** l'intégration pour chaque pièce.
 
 Sur l'entrée → **Configurer**. Pas besoin de tout recréer.
 
-![Configuration du thermostat](../docs/images/config-thermostat.jpg)
+![Configuration du thermostat](https://raw.githubusercontent.com/XAV59213/chauffage/main/docs/images/config-thermostat.jpg)

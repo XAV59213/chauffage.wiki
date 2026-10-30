@@ -1,16 +1,18 @@
 # Wiki — Chauffage Electrique Fil Pilote FR
 
+🇫🇷 Français · 🇬🇧 [English](Home-EN.md)
+
 Integration Home Assistant locale pour piloter des radiateurs électriques français à **fil pilote** depuis un **thermostat virtuel**.
 
 ## Pages
 
-- [Configuration](Configuration)
-- [Fonctionnement](Fonctionnement)
-- [Carte Lovelace](Carte)
-- [Notifications](Notifications)
-- [Dépannage](Depannage)
+- [Configuration](Configuration.md)
+- [Fonctionnement](Fonctionnement.md)
+- [Carte Lovelace](Carte.md)
+- [Notifications](Notifications.md)
+- [Dépannage](Depannage.md)
 
-Version documentée : **3.1.27** (manifest, `VERSION` et tag de release alignés ; HACS installe le zip `electric_heater.zip` de la release).
+Version documentée : **3.1.28** (manifest, `VERSION` et tag de release alignés ; HACS installe le zip `electric_heater.zip` de la release).
 
 ## En deux phrases
 

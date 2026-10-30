@@ -1,10 +1,15 @@
-**Chauffage Fil Pilote FR**
-
+**🇫🇷 Français**
 - [Accueil](Home)
 - [Configuration](Configuration)
 - [Fonctionnement](Fonctionnement)
-- [Carte Lovelace](Carte)
+- [Carte](Carte)
 - [Notifications](Notifications)
 - [Dépannage](Depannage)
 
-[Dépôt GitHub](https://github.com/XAV59213/chauffage) · [Releases](https://github.com/XAV59213/chauffage/releases)
+**🇬🇧 English**
+- [Home](Home-EN)
+- [Configuration](Configuration-EN)
+- [How it works](Fonctionnement-EN)
+- [Card](Carte-EN)
+- [Notifications](Notifications-EN)
+- [Troubleshooting](Depannage-EN)

@@ -1,5 +1,7 @@
 # Carte Lovelace « Chauffage Fil Pilote »
 
+🇫🇷 Français · 🇬🇧 [English](Carte-EN.md)
+
 Livrée avec l'intégration (depuis 3.1.7), rien à installer en plus.
 
 ```yaml
@@ -8,7 +10,7 @@ type: custom:electric-heater-card
 
 Tableau de bord → **Modifier** → **Ajouter une carte** → **Chauffage Fil Pilote**.
 
-![Carte](https://raw.githubusercontent.com/XAV59213/chauffage/main/docs/images/carte-chauffage.jpg)
+![Carte](../docs/images/carte-chauffage.jpg)
 
 ## Ce qu'elle affiche (découverte automatique)
 
